@@ -1,20 +1,4 @@
-"""Demonstrate Delta Lake append and time travel using REAL UNSW-NB15 records.
 
-Place this file in IDS-project/big_data/src/ alongside scripts 18–22.
-
-Input:  data/raw/UNSW_NB15_training-set.csv (the official training split)
-Output: big_data/results/delta_real_data/<timestamp>/
-        big_data/storage_delta_history/<timestamp>/unsw_history_demo/
-
-Demonstration (defaults):
-  Version 0: first 1,000 records ordered by the official id.
-  Version 1: append the next 250 distinct records from the same source.
-  Time travel: read version 0 again *after* the append and verify its contents.
-
-Only new, timestamped output folders are created; the input CSV and existing
-Delta/Parquet tables are never modified. This is a correctness demonstration,
-not a performance benchmark or a production ingestion system.
-"""
 
 import argparse
 import csv

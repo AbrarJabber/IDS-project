@@ -1,7 +1,4 @@
-"""
-Validate saved storage-benchmark results and generate report figures.
-Requires pandas and matplotlib, already used by earlier visualizations.
-"""
+
 
 import argparse
 import json
